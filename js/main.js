@@ -157,6 +157,21 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --- 7. Project Architecture Detail Modal Data & Handler ---
   const projectDetails = {
+    'trustrag': {
+      title: 'TrustRAG',
+      category: 'Enterprise Document Intelligence & RAG System',
+      summary: 'Containerized, multi-user document intelligence platform with hybrid retrieval, NLI verification to curb hallucinations, and automatic DuckDB SQL routing for tabular data.',
+      tech: ['Python 3.11', 'FastAPI', 'React/Vite', 'Qdrant', 'DuckDB', 'SQLite', 'Groq (Qwen 3.8 27B)', 'Hugging Face', 'Docker Compose', 'Nginx', 'GitHub Actions'],
+      highlights: [
+        'Multi-Tenant Isolation: Enforces strict per-user user_id scoping across vector search, sparse retrieval, ingestion manifests, and SQL queries using SQLite/JWT auth.',
+        'Hybrid Retrieval & Verification: Combines BM25 + dense vector search with Reciprocal Rank Fusion (RRF), cross-encoder reranking, and an NLI verification gate (verified, partial, unverified, closed_world_refusal).',
+        'Query Expansion: Uses bidirectional query expansion and fuzzy matching to improve deep-section recall on dense PDFs and technical papers.',
+        'Structured Tabular Routing: Routes CSV/tabular uploads directly to DuckDB SQL with dynamic context scaling to prevent truncated aggregations.',
+        'Containerization & CI: Full-stack Docker Compose setup (FastAPI, Nginx/React, Qdrant with persistent volumes) with GitHub Actions CI and a 45+ test pytest regression suite.'
+      ],
+      github: 'https://github.com/Shyam1826/TrustRAG.git',
+      demo: null
+    },
     'adaptive-dataset': {
       title: 'Adaptive Semi-Structured Dataset Reconstruction Engine',
       category: 'Data Science & Machine Learning Engine',
